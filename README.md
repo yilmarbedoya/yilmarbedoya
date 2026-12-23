@@ -16,14 +16,22 @@ I run **BEDOYA**, a private advisory firm in Medellín, Colombia.
 
 **[wompi-checkout-kit](https://github.com/yilmarbedoya/wompi-checkout-kit)** signs payment links and verifies webhooks for a Colombian payment gateway. TypeScript, tested, no dependencies.
 
-**[BIORYNQ](https://apps.apple.com/co/app/biorynq/id6824976947)** is an iOS app I took from idea to the App Store. The code is private.
+### My own businesses, live
 
-### Work I can describe
+I founded these and built their software. You can visit the sites; the code stays private.
 
-Most of what I build belongs to a business, so the code stays private.
+<table>
+<tr>
+<td width="50%"><a href="https://lamesadepiedra.com"><img src="assets/la-mesa.jpg" width="100%" alt="La Mesa de Piedra home page: Thirteen legends, seven seats"></a></td>
+<td width="50%"><a href="https://www.capricornioatelier.com"><img src="assets/orlis.jpg" width="100%" alt="Orlis Atelier home page: a marble statue with a gold laurel and necklaces"></a></td>
+</tr>
+<tr>
+<td valign="top"><b><a href="https://lamesadepiedra.com">La Mesa de Piedra</a></b><br>An AI council that reviews a trade before you place it. Bilingual site and members' area: accounts, row-level security, and access that opens or closes with each payment event. Supabase and JavaScript.</td>
+<td valign="top"><b><a href="https://www.capricornioatelier.com">Orlis Atelier</a></b><br>An 18k gold jewelry house in Medellín. Online store with its own back office: catalogue, orders, inventory, layaway, daily pricing, certificates and two-step sign-in. Next.js, TypeScript and Postgres.</td>
+</tr>
+</table>
 
-- **An online store with its own back office:** catalogue, orders, inventory, layaway, daily pricing, certificates, two-step sign-in, and browser tests. Next.js, TypeScript and Postgres.
-- **A members' platform:** accounts, row-level security, and access that opens or closes with each payment event. Supabase and JavaScript.
+**[BIORYNQ](https://apps.apple.com/co/app/biorynq/id6824976947)** is an iOS app I took from idea to the App Store.
 
 ### How I work
 
