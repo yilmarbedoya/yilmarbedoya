@@ -8,13 +8,13 @@ I run **BEDOYA**, a private advisory firm in Medellín, Colombia.
 
 Real companies, live today. Open any of them.
 
+<a href="assets/biorynq-motion.mp4"><img src="assets/biorynq-motion.webp" width="100%" alt="BIORYNQ film: phones turn over a ring of green light, then the ring rolls across the screen, writes the name and becomes the Q"></a>
+
+**[BIORYNQ](https://apps.apple.com/co/app/biorynq/id6824976947)** · An iPhone app that reminds you of what you take every day and tells you when to restock. I took it from idea to the App Store. The film above is made in code, picture and score, with real screens of the app. [Watch it with sound](assets/biorynq-motion.mp4) · [Website](https://biorynq.com)
+
 <a href="https://www.capricornioatelier.com"><img src="assets/orlis.gif" width="100%" alt="Orlis Atelier: velvet curtains open onto a marble figure wearing a gold laurel, then the page walks through ancient courts"></a>
 
 **[Orlis Atelier](https://www.capricornioatelier.com)** · An 18k gold jewelry house in Medellín. The store runs on its own back office: catalogue, orders, inventory, layaway, daily pricing, certificates and two-step sign-in. Next.js, TypeScript, Postgres.
-
-<a href="https://apps.apple.com/co/app/biorynq/id6824976947"><img src="assets/biorynq.gif" width="100%" alt="BIORYNQ: a green ring follows the phone as the page shows reminders, protocols, stock and rhythm"></a>
-
-**[BIORYNQ](https://apps.apple.com/co/app/biorynq/id6824976947)** · An iPhone app that reminds you of what you take every day and tells you when to restock. I took it from idea to the App Store. [Website](https://biorynq.com)
 
 <a href="https://lamesadepiedra.com"><img src="assets/la-mesa.gif" width="100%" alt="La Mesa de Piedra: a council of AI strategists reviews a trade, one voice after another"></a>
 
