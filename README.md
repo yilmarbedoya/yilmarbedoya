@@ -20,6 +20,10 @@ Real companies, live today. Open any of them.
 
 **[La Mesa de Piedra](https://lamesadepiedra.com)** · A council of AI strategists that reviews a trade before you place it. Bilingual site and members' area, with access that opens or closes on each payment event. Supabase, JavaScript.
 
+<a href="https://ethumanlab.com"><img src="assets/et.gif" width="100%" alt="ET Human Lab: four goals shown as living tissue, then a plan put together piece by piece"></a>
+
+**[ET Human Lab](https://ethumanlab.com)** · Body-recomposition advisory: training, sleep, nutrition habits and weekly follow-up. A free assessment scores your answers and emails you a PDF report with its sources. JavaScript, serverless functions.
+
 The code of these businesses is private. One piece is open: **[wompi-checkout-kit](https://github.com/yilmarbedoya/wompi-checkout-kit)**, which signs payment links and verifies webhooks for a Colombian payment gateway.
 
 ### How I work
