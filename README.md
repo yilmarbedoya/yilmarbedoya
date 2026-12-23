@@ -8,9 +8,9 @@ I run **BEDOYA**, a private advisory firm in Medellín, Colombia.
 
 Real companies, live today. Open any of them.
 
-<a href="assets/biorynq-motion.mp4"><img src="assets/biorynq-motion.webp" width="100%" alt="BIORYNQ film: phones turn over a ring of green light, then the ring rolls across the screen, writes the name and becomes the Q"></a>
+<a href="https://yilmarbedoya.github.io/yilmarbedoya/films/biorynq/"><img src="assets/biorynq-motion.webp" width="100%" alt="BIORYNQ film: phones turn over a ring of green light, then the ring rolls across the screen, writes the name and becomes the Q"></a>
 
-**[BIORYNQ](https://apps.apple.com/co/app/biorynq/id6824976947)** · An iPhone app that reminds you of what you take every day and tells you when to restock. I took it from idea to the App Store. The film above is made in code, picture and score, with real screens of the app. [Watch it with sound](assets/biorynq-motion.mp4) · [Website](https://biorynq.com)
+**[BIORYNQ](https://apps.apple.com/co/app/biorynq/id6824976947)** · An iPhone app that reminds you of what you take every day and tells you when to restock. I took it from idea to the App Store. The film above is made in code, picture and score, with real screens of the app. [Watch it with sound](https://yilmarbedoya.github.io/yilmarbedoya/films/biorynq/) · [Website](https://biorynq.com)
 
 <a href="https://www.capricornioatelier.com"><img src="assets/orlis.gif" width="100%" alt="Orlis Atelier: velvet curtains open onto a marble figure wearing a gold laurel, then the page walks through ancient courts"></a>
 
