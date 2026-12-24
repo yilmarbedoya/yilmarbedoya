@@ -20,9 +20,9 @@ Real companies, live today. Open any of them.
 
 **[La Mesa de Piedra](https://lamesadepiedra.com)** · A council of AI strategists that reviews a trade before you place it. Bilingual site and members' area, with access that opens or closes on each payment event. Supabase, JavaScript. [Watch the film with sound](https://yilmarbedoya.github.io/yilmarbedoya/films/mesa/)
 
-<a href="https://ethumanlab.com"><img src="assets/et.gif" width="100%" alt="ET Human Lab: four goals shown as living tissue, then a plan put together piece by piece"></a>
+<a href="https://yilmarbedoya.github.io/yilmarbedoya/films/et/"><img src="assets/et-motion.webp" width="100%" alt="ET Human Lab film: a light answers the free test, passes to the consultation and to a written protocol; then a peptide travels to a cell, the metabolism lights up, and four spheres join into a protocol of training, sleep, nutrition and follow-up"></a>
 
-**[ET Human Lab](https://ethumanlab.com)** · Body-recomposition advisory: training, sleep, nutrition habits and weekly follow-up. A free assessment scores your answers and emails you a PDF report with its sources. JavaScript, serverless functions.
+**[ET Human Lab](https://ethumanlab.com)** · Body-recomposition advisory: training, sleep, nutrition habits and weekly follow-up. A free assessment scores your answers and emails you a PDF report with its sources. JavaScript, serverless functions. ET does not sell or supply products. [Watch the film with sound](https://yilmarbedoya.github.io/yilmarbedoya/films/et/)
 
 The code of these businesses is private. One piece is open: **[wompi-checkout-kit](https://github.com/yilmarbedoya/wompi-checkout-kit)**, which signs payment links and verifies webhooks for a Colombian payment gateway.
 
