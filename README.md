@@ -16,9 +16,9 @@ Real companies, live today. Open any of them.
 
 **[Orlis Atelier](https://www.capricornioatelier.com)** · An 18k gold jewelry house in Medellín. The store runs on its own back office: catalogue, orders, inventory, layaway, daily pricing, certificates and two-step sign-in. Next.js, TypeScript, Postgres. [Watch the film with sound](https://yilmarbedoya.github.io/yilmarbedoya/films/orlis/)
 
-<a href="https://lamesadepiedra.com"><img src="assets/la-mesa.gif" width="100%" alt="La Mesa de Piedra: a council of AI strategists reviews a trade, one voice after another"></a>
+<a href="https://yilmarbedoya.github.io/yilmarbedoya/films/mesa/"><img src="assets/mesa-motion.webp" width="100%" alt="La Mesa de Piedra film: price candles land on a stone table, seven AI strategists lay their data on it, and the risk strategist vetoes the trade"></a>
 
-**[La Mesa de Piedra](https://lamesadepiedra.com)** · A council of AI strategists that reviews a trade before you place it. Bilingual site and members' area, with access that opens or closes on each payment event. Supabase, JavaScript.
+**[La Mesa de Piedra](https://lamesadepiedra.com)** · A council of AI strategists that reviews a trade before you place it. Bilingual site and members' area, with access that opens or closes on each payment event. Supabase, JavaScript. [Watch the film with sound](https://yilmarbedoya.github.io/yilmarbedoya/films/mesa/)
 
 <a href="https://ethumanlab.com"><img src="assets/et.gif" width="100%" alt="ET Human Lab: four goals shown as living tissue, then a plan put together piece by piece"></a>
 
