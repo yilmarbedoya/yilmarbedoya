@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="Yilmar Bedoya. Business strategy and AI systems for companies.">
+<img src="assets/header-motion.webp" width="100%" alt="Yilmar Bedoya. Business strategy and AI systems for companies.">
 
 Every company loses money somewhere nobody is looking. I find that place, and I build the system that closes it.
 
@@ -6,7 +6,7 @@ I run **BEDOYA**, a private advisory firm. In person across Colombia, from Medel
 
 ### Businesses I founded and built
 
-Everything below is mine, and it is live. As you look, picture your own company in its place.
+Health, jewelry, finance and wellness: different industries, one way of working. All of it is mine, and it is live. Yours can be next.
 
 <a href="https://yilmarbedoya.github.io/yilmarbedoya/films/biorynq/"><img src="assets/biorynq-motion.webp" width="100%" alt="BIORYNQ film: phones turn over a ring of green light, then the ring rolls across the screen, writes the name and becomes the Q"></a>
 
@@ -40,12 +40,12 @@ Everything below is mine, and it is live. As you look, picture your own company 
 
 [Watch the film with sound](https://yilmarbedoya.github.io/yilmarbedoya/films/et/)<br><sub>JavaScript, serverless functions, PDF reports.</sub>
 
-The code of these businesses is private. One piece is open: **[wompi-checkout-kit](https://github.com/yilmarbedoya/wompi-checkout-kit)**, which signs payment links and verifies webhooks for a Colombian payment gateway.
+The code of these businesses stays private. So would yours.
 
 ### How I work
 
-One objective. One system. One number that shows whether it worked. I build with AI, mainly Claude, and I say so.
+One objective. One system. One number that shows whether it worked. I build with AI, and I say so.
 
 ### Contact
 
-Which of these would you like to see working in your company? [Write to me on LinkedIn](https://www.linkedin.com/in/bedoya-privada), in Spanish or English.
+What would your company do with a system built only for it? [Write to me on LinkedIn](https://www.linkedin.com/in/bedoya-privada), in Spanish or English.
