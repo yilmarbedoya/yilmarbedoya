@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Yilmar Bedoya. Business strategy and AI systems for companies.">
+<img src="assets/header.svg" width="100%" alt="Yilmar Bedoya. Business strategy and AI systems for companies.">
 
 Every company loses money somewhere nobody is looking. I find that place, and I build the system that closes it.
 
