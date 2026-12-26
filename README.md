@@ -2,7 +2,7 @@
 
 Every company loses money somewhere nobody is looking. I find that place, and I build the system that closes it.
 
-I run **BEDOYA**, a private advisory firm in Medellín, Colombia.
+I run **BEDOYA**, a private advisory firm. In person across Colombia, from Medellín. Online, anywhere in the world.
 
 ### Businesses I founded and built
 
