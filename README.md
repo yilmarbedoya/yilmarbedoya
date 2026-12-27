@@ -1,6 +1,6 @@
 <img src="assets/header-motion.webp" width="100%" alt="Yilmar Bedoya. Business strategy and AI systems for companies.">
 
-Every company loses money somewhere nobody is looking. I find that place, and I build the system that closes it.
+Every good company does something better than anyone else. I build what takes it further.
 
 I run **BEDOYA**, a private advisory firm. In person across Colombia, from Medellín. Online, anywhere in the world.
 
