@@ -2,7 +2,7 @@
 
 Every good company does something better than anyone else. I build what takes it further.
 
-I run **BEDOYA**, a private advisory firm. In person across Colombia, from Medellín. Online, anywhere in the world.
+I run **[BEDOYA](https://bedoyaprivada.com/yilmar-bedoya/)**, a private advisory firm. In person across Colombia, from Medellín. Online, anywhere in the world.
 
 ### Businesses I founded and built
 
@@ -48,4 +48,4 @@ One objective. One system. One number that shows whether it worked. I build with
 
 ### Contact
 
-What would your company do with a system built only for it? [Write to me on LinkedIn](https://www.linkedin.com/in/bedoya-privada), in Spanish or English.
+What would your company do with a system built only for it? [Write to me on LinkedIn](https://www.linkedin.com/in/bedoya-privada), in Spanish or English. En español: [bedoyaprivada.com/yilmar-bedoya](https://bedoyaprivada.com/yilmar-bedoya/).
